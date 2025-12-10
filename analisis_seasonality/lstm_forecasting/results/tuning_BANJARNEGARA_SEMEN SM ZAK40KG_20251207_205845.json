@@ -1,0 +1,50 @@
+{
+    "gudang": "BANJARNEGARA",
+    "material": "SEMEN SM ZAK40KG",
+    "timestamp": "20251207_205845",
+    "best_params": {
+        "window_size": 7,
+        "epochs": 150,
+        "learning_rate": 0.001,
+        "batch_size": 16,
+        "lstm_units_1": 50,
+        "lstm_units_2": 25,
+        "dropout_rate": 0.1,
+        "patience": 10,
+        "min_delta": 0.0001
+    },
+    "top_10_results": [
+        {
+            "params": {
+                "window_size": 7,
+                "epochs": 150,
+                "learning_rate": 0.001,
+                "batch_size": 16,
+                "lstm_units_1": 50,
+                "lstm_units_2": 25,
+                "dropout_rate": 0.1,
+                "patience": 10,
+                "min_delta": 0.0001
+            },
+            "mse": 0.02495181348925681,
+            "mae": 0.11986527508816262,
+            "mape": 343.22536073755225
+        },
+        {
+            "params": {
+                "window_size": 7,
+                "epochs": 150,
+                "learning_rate": 0.0001,
+                "batch_size": 16,
+                "lstm_units_1": 50,
+                "lstm_units_2": 25,
+                "dropout_rate": 0.1,
+                "patience": 10,
+                "min_delta": 0.0001
+            },
+            "mse": 0.025270686067988258,
+            "mae": 0.12038137581797684,
+            "mape": 335.45555498966127
+        }
+    ]
+}

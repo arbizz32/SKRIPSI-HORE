@@ -1,0 +1,22 @@
+services:
+  arm_db:
+    image: postgres:17
+    container_name: arm_db
+    environment:
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: admin
+      POSTGRES_DB: arm_db
+    ports:
+      - "5433:5432"
+    volumes:
+      - arm_db_volume:/var/lib/postgresql/data
+      - ./init/arm_db/init.sql:/docker-entrypoint-initdb.d/init.sql
+    networks:
+      - airflow_network
+
+volumes:
+  arm_db_volume:
+
+networks:
+  airflow_network:
+    external: true
